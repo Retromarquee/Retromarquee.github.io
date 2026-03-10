@@ -1,7 +1,7 @@
 ---
-title: Basicpage template
-author: Your Name
-shortbio: Short bio
+title: Tesi Magistrale
+author: Marco Samele
+shortbio: Studente di Lingue Moderne, Letterature e Traduzione presso l'Università del Salento
 description-meta: Short bio for meta-data
 og-url: https://basicpage.github.io
 location: Location, office
